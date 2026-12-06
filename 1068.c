@@ -40,8 +40,8 @@ int main() {
         NO *topo = NULL;
         int ok = 1;
         for (int j = 0; s[j] != '\0' && ok; j++) {
-            if (s[j] == '(') push('(', &topo);
-            else if (s[j] == ')') ok = pop(&topo);   
+            if (s[j] == '(') push('(', &topo);        //Se estiver abrindo empilha, se estiver fechando, estoura
+            else if (s[j] == ')') ok = pop(&topo);    //Por essa logica, se sobra algo, ou swe fechou sem abrir esta errado
         }
         if (ok && topo == NULL) printf("correct\n");
         else printf("incorrect\n");
