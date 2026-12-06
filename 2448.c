@@ -1,4 +1,3 @@
-@@ -0,0 +1,51 @@
 /* --------------------------------------------------------------------------
 Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : Luis Felippe Guimaraes Pinheiro
@@ -12,10 +11,10 @@ Uso de IA   : Eu sempre peco pro claude corrigir de qualquer forma, mas os meus 
               pois a distancia podia estourar o tamanho da variavel int.
 -------------------------------------------------------------------------- */
 
-  #include <stdio.h>
+#include <stdio.h>
 #include <stdlib.h>
 
-int BuscaBinaria(int endereco[], int n, int entrega) {
+int BuscaBinaria(int endereco[], int n, int entrega) { //encontra o endereco rapidamente
     int inicio = -1, fim = n, meio;
     while (inicio < fim - 1) {
         meio = (inicio + fim) / 2;
@@ -27,7 +26,7 @@ int BuscaBinaria(int endereco[], int n, int entrega) {
 
 int main() {
     int n, m;
-    scanf("%d %d", &n, &m);
+    scanf("%d %d", &n, &m); //casas e encomendas
 
     int endereco[n];                  
     for (int i = 0; i < n; i++)
@@ -40,8 +39,8 @@ int main() {
     for (int i = 0; i < m; i++) {
         scanf("%d", &entrega);
         int alvo = BuscaBinaria(endereco, n, entrega);   
-        percorrido += abs(alvo - atual);
-        atual = alvo;                
+        percorrido += abs(alvo - atual); //modulo da distancia vai pro quanto percorremos no total
+        atual = alvo;                    //agora estamos no endereco novo
     }
 
     printf("%lld\n", percorrido);
