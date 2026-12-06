@@ -2,7 +2,7 @@
 Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : Luis Felippe Guimaraes Pinheiro
 Linguagem   : C
-Problema    : 
+Problema    : https://judge.beecrowd.com/pt/problems/view/1194
 Data        : 27/11/2026
 Objetivo    : montar uma arvore binaria em notacao posfixa, tendo suas notacoes infixa e prefixa
 Dificuldade : Saber como implementar o algoritmo. Deu pra perceber que a prefixa mostrava a raiz, e a infixa, dividia a arvore, mas pensar como 
