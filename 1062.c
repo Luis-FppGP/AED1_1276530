@@ -39,12 +39,12 @@ int simula(int a[], int n) {
     int prox = 1, ok = 1;
 
     for (int i = 0; i < n && ok; i++) {
-
+        // empilha até o vagão desejado ficar no topo ou acabarem os vagões
         while (prox <= n && (topo == NULL || topo->valor != a[i]))
             push(prox++, &topo);
 
-        if (topo != NULL && topo->valor == a[i]) pop(&topo);   
-        else ok = 0;                                            
+        if (topo != NULL && topo->valor == a[i]) pop(&topo);   //Se estiver batendo, tiramos o vagão
+        else ok = 0;                                           //Se estiver enterrado, travou
     }
 
     while (topo != NULL) pop(&topo);  
@@ -54,11 +54,11 @@ int simula(int a[], int n) {
 int main() {
     int n, a[1000];
 
-    while (scanf("%d", &n) == 1 && n != 0) {
+    while (scanf("%d", &n) == 1 && n != 0) {  //aguarda parada
         while (1) {
             int x;
             scanf("%d", &x);
-            if (x == 0) break;          
+            if (x == 0) break;          //fim do bloco atual
 
             a[0] = x;
             for (int i = 1; i < n; i++)
@@ -66,7 +66,7 @@ int main() {
 
             printf(simula(a, n) ? "Yes\n" : "No\n");
         }
-        printf("\n");                   
+        printf("\n");                   //quebra de linha da separacao dos blocos
     }
     return 0;
 }
