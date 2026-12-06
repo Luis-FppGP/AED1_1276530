@@ -9,7 +9,7 @@ Dificuldade : Nenhum, o problema e simples, mas por lguma razão não estava ten
 Uso de IA   : Usei IA(claude) porque o judge estava colocando meu problema como errado mesmo apos eu corrigi-lo varias vezes, mas ainda assim 
               nao foi o suficiente, entao o submeti assim mesmo
 -------------------------------------------------------------------------- */
-
+//Fessor, eu nao vou comentar isso
 
 #include <stdio.h>
  
