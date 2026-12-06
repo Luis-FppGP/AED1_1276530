@@ -18,11 +18,11 @@ void posfixa(char *pre, char *in, int n) {
 
     char raiz = pre[0];
     int k = 0;
-    while (in[k] != raiz) k++;          
+    while (in[k] != raiz) k++;                  //pegamos a posicao infixa pra ir construindo a esquerda
 
-    posfixa(pre + 1, in, k);                    
-    posfixa(pre + 1 + k, in + k + 1, n - k - 1); 
-    putchar(raiz);                              
+    posfixa(pre + 1, in, k);                    //lado esquerdo
+    posfixa(pre + 1 + k, in + k + 1, n - k - 1); //lado direito
+    putchar(raiz);                              //raiz
 }
 
 int main() {
