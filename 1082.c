@@ -5,7 +5,6 @@ Linguagem   : C
 Problema    : https://judge.beecrowd.com/pt/problems/view/1082
 Data        : 04/12/2026
 Objetivo    : Dizer se um grafo e conexo ou desconexo e imprimir os subgrafos
-
 Dificuldade : Fazer as comparacoes entre os valores dos algarismos de forma otimizada, adaptar o dfs ao problema             
 Uso de IA   : Eu ia montar uma matriz inteira do alfabeto e uma serie de ifs e elses para cada letra, mas
               cada letra possui um equivalente numerico em C, entao o Claude me ensinou e permitiu economizar um tempo nisso.
