@@ -3,7 +3,7 @@ Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : Luis Felippe Guimaraes Pinheiro
 Linguagem   : C
 Problema    : https://judge.beecrowd.com/pt/problems/view/1200
-Data        : 24/08/2026
+Data        : 04/12/2026
 Objetivo    : Fazer um sistema que responde a comandos para uma árvore binária
 Dificuldade : Eu nao sabia o que era EOF, e no exemplo parecia que a arvore tinha um criterio de preencher primeiro pela direita.
 Uso de IA   : Mais na parte do EOF mesmo, boa parte do codigo eu so reaproveitei do 1194 entao nao foi muito complexo.
